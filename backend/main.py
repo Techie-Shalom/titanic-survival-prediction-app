@@ -4,6 +4,8 @@ import joblib
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
 from pathlib import Path
+import sklearn
+print("scikit-learn version:", sklearn.__version__)
 
 # Locate and load the trained pipeline
 MODEL_PATH = Path(__file__).resolve().parent / "models" / "titanic_pipeline.pkl"
